@@ -8,8 +8,6 @@ zerops:
         - ./main
     run:
       base: alpine/nodejs@24
-      prepareCommands:
-        - echo "aaa"
       healthCheck:
         httpGet:
           port: 8080
