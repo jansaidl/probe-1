@@ -22,10 +22,6 @@ zerops:
           httpSupport: true
       envVariables:
         MYPORT: "8080"
-        MYPORTX1: "8081"
-        MYPORTX2: "8082"
-        MYPORTX4: "8083"
-        MYPORTX5: "8084"
       start: ./main
   - setup: appcontianer
     build:
